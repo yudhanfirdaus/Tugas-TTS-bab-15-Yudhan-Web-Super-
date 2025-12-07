@@ -1,0 +1,30 @@
+/* style.css */
+
+/* Pengaturan Font dan Latar Belakang Dasar */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Latar belakang sangat terang, mendukung Bootstrap */
+}
+
+/* Kustomisasi Gambar Profil */
+#profile-pic {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* Memastikan gambar bulat tanpa terdistorsi */
+}
+
+/* Efek Interaktif (Hover) pada Kartu di Bagian Minat & Hobi */
+.card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; 
+    /* Menambahkan transisi untuk animasi yang mulus */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Kartu bergerak sedikit ke atas saat di-hover */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Menambahkan bayangan yang lebih kuat */
+}
+
+/* Penyesuaian Bagian Footer */
+footer {
+    padding: 15px 0;
+}
